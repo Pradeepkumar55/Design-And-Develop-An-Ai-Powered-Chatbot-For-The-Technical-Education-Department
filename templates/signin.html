@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Sign In — Student AI</title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+        <style>
+            :root{ --accent:#6b46c1; --accent-2:#60a5fa; }
+            html,body{height:100%;}
+            body{
+                background:#000;
+                color:#eef2ff;
+                font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial;
+                display:flex;align-items:center;justify-content:center;padding:24px;
+            }
+            .wrap{display:flex;gap:48px;align-items:center;max-width:900px;width:100%;}
+            .panel{flex:1;max-width:460px;background:linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));border-radius:16px;padding:32px;box-shadow:0 10px 30px rgba(2,6,23,0.7);border:1px solid rgba(255,255,255,0.04);}
+            .hero{flex:1;color:#fff;}
+            .brand{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+            .logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--accent-2),var(--accent));display:flex;align-items:center;justify-content:center;font-weight:700;color:#fff}
+            h1{font-size:28px;margin:0 0 8px}
+            p.lead{color:rgba(238,242,255,0.8);margin:0 0 18px}
+            label{font-weight:600;color:#fff;font-size:14px}
+            .form-control{background:transparent;border:1px solid rgba(255,255,255,0.08);color:#fff;padding:12px;border-radius:10px}
+            .form-control::placeholder{color:rgba(238,242,255,0.5)}
+            .btn-primary{background:linear-gradient(90deg,var(--accent),#4c1d95);border:none;padding:10px 14px;border-radius:10px}
+            .muted{color:rgba(238,242,255,0.6);font-size:13px}
+            .small-link{color:var(--accent-2);font-weight:600}
+            @media (max-width:880px){.wrap{flex-direction:column;}.hero{order:2}.panel{order:1;width:100%;}}
+        </style>
+    </head>
+    <body>
+        <div class="wrap">
+            <div class="panel">
+                <div class="brand">
+                    <div class="logo">AI</div>
+                    <div>
+                        <div style="font-weight:700">Student AI Chatbot</div>
+                        <div class="muted">Smart help for students</div>
+                    </div>
+                </div>
+
+                <h1>Welcome back</h1>
+                <p class="lead">Sign in to continue chatting with the Student AI assistant.</p>
+
+                        <form method="POST" class="mt-3">
+                            {% if error %}
+                                <div class="alert alert-danger" role="alert">{{ error }}</div>
+                            {% endif %}
+                    <div class="mb-3">
+                        <label for="email">Email</label>
+                        <input id="email" name="email" type="email" class="form-control" placeholder="your@school.edu" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="password">Password</label>
+                        <input id="password" name="password" type="password" class="form-control" placeholder="Password" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">Sign In</button>
+                </form>
+
+                <div class="text-center mt-3 muted">Don’t have an account? <a class="small-link" href="/register">Register</a></div>
+            </div>
+
+            <div class="hero">
+                <div style="background:linear-gradient(135deg,#071124,rgba(255,255,255,0.02));padding:28px;border-radius:16px;">
+                    <h2 style="margin-top:0">Chat with your campus assistant</h2>
+                    <p class="muted">Ask about schedules, grades, and administration — instant answers tailored to students.</p>
+                    <div style="margin-top:18px;display:flex;gap:10px;flex-wrap:wrap">
+                        <span style="background:rgba(255,255,255,0.04);padding:8px 12px;border-radius:999px;font-weight:600">Check grades</span>
+                        <span style="background:rgba(255,255,255,0.04);padding:8px 12px;border-radius:999px;font-weight:600">Exam dates</span>
+                        <span style="background:rgba(255,255,255,0.04);padding:8px 12px;border-radius:999px;font-weight:600">Syllabus</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

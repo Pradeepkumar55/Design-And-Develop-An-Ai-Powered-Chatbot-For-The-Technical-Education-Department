@@ -1,0 +1,315 @@
+version: "3.1"
+
+intents:
+  - greet
+  - goodbye
+  - creator
+  - name
+  - hours
+  - number
+  - course
+  - fees
+  - admission
+  - document
+  - uniform
+  - dress_code
+  - college_intake
+  - facilities
+  - infrastructure
+  - placement
+  - scholarship
+  - committee
+  - hod
+  - ithod
+  - computerhod
+  - extchod
+  - principal
+  - floor
+  - event
+  - sports
+  - library
+  - canteen
+  - menu
+  - hostel
+  - mess_timetable
+  - vacation
+  - syllabus
+  - ragging
+  - nlu_fallback
+
+entities:
+  - branch
+  - department
+
+slots:
+  requested_slot:
+    type: categorical
+    values:
+      - branch
+      - department
+    influence_conversation: true
+    mappings:
+    - type: from_entity
+      entity: branch
+    - type: from_entity
+      entity: department
+
+responses:
+  utter_greet:
+  - text: "Hello! I'm your college information assistant. How can I help you today?"
+  
+  utter_goodbye:
+  - text: "Goodbye! Have a great day!"
+  - text: "See you later! Feel free to ask if you have more questions."
+
+  utter_iamabot:
+  - text: "I am your college information assistant, here to help you with any questions about the college."
+
+  utter_creator:
+  - text: "I was created by the college's technical team to assist you with your queries."
+
+  utter_dress_code:
+  - text: |
+      The college dress code policy is as follows:
+      - Formal attire is required on all weekdays
+      - Jeans and t-shirts are allowed on Fridays and Saturdays
+      - Wearing ID cards is mandatory at all times
+      - Avoid wearing slippers or open-toed footwear
+      - Dress modestly and professionally
+      
+      Specific requirements:
+      - Boys: Shirt with formal pants, formal shoes
+      - Girls: Salwar kameez/Formal shirt with pants/Formal skirt
+      
+      Special days may have specific dress codes which will be announced in advance.
+
+  # College Information Responses
+  utter_hours:
+  - text: "The college is open from 8:00 AM to 5:00 PM, Monday to Saturday."
+
+  utter_number:
+  - text: "You can contact the college at: +91-XXX-XXXXXXX or email us at info@college.edu"
+
+  utter_location:
+  - text: "Our college is located at: 123 College Road, City, State, Pincode. Here's a map link: [Google Maps](https://maps.google.com)"
+
+  utter_course:
+  - text: |
+      We offer the following undergraduate and postgraduate programs:
+      - B.Tech in Computer Science
+      - B.Tech in Information Technology
+      - B.Tech in Electronics & Communication
+      - B.Tech in Mechanical Engineering
+      - B.Tech in Civil Engineering
+      - M.Tech in Computer Science
+      - MBA
+      - MCA
+
+  utter_fees:
+  - text: |
+      Here's the fee structure (per annum):
+      - B.Tech: ₹1,20,000
+      - M.Tech: ₹1,50,000
+      - MBA: ₹1,80,000
+      - MCA: ₹1,00,000
+      
+      Hostel fees (per semester):
+      - AC Room: ₹75,000
+      - Non-AC Room: ₹50,000
+
+  utter_admission:
+  - text: |
+      Admission Process:
+      1. Fill out the online application form
+      2. Appear for the entrance exam (if applicable)
+      3. Attend counseling session
+      4. Document verification
+      5. Fee payment
+      6. Enrollment
+
+  utter_document:
+  - text: |
+      Required documents for admission:
+      - 10th and 12th mark sheets
+      - Transfer Certificate
+      - Migration Certificate
+      - Aadhar Card
+      - Passport size photographs
+      - Caste Certificate (if applicable)
+      - Income Certificate (if applicable)
+
+  utter_uniform:
+  - text: |
+      College Dress Code:
+      - Monday to Thursday: Formal (Shirt, Trousers for Boys; Churidar/Salwar for Girls)
+      - Friday: Casual (Decent casuals)
+      - Saturday: College T-shirt with jeans/formal pants
+
+  utter_college_intake:
+  - text: |
+      Student Intake per Branch (per year):
+      - Computer Science: 120 students
+      - IT: 60 students
+      - ECE: 60 students
+      - Mechanical: 60 students
+      - Civil: 60 students
+      - M.Tech: 24 students per specialization
+      - MBA: 60 students
+      - MCA: 60 students
+
+  utter_facilities:
+  - text: |
+      College Facilities:
+      - Well-equipped laboratories
+      - Central library with digital resources
+      - Sports complex
+      - Hostel facilities
+      - Cafeteria
+      - Medical room
+      - Transportation
+      - Wi-Fi enabled campus
+
+  utter_infrastructure:
+  - text: |
+      Campus Infrastructure:
+      - 10-acre campus
+      - 5 academic blocks
+      - 2 hostels (Boys & Girls)
+      - Central library
+      - Auditorium
+      - Sports ground
+      - Cafeteria
+      - Medical facility
+
+  utter_placement:
+  - text: |
+      Placement Highlights:
+      - 90% placement record
+      - Highest package: ₹42 LPA
+      - Average package: ₹6.5 LPA
+      - Top recruiters: TCS, Infosys, Wipro, Amazon, Microsoft, Google
+
+  utter_scholarship:
+  - text: |
+      Available Scholarships:
+      - Merit-based scholarships
+      - Government scholarships
+      - Sports quota scholarships
+      - Fee waiver for economically weaker sections
+      - Special scholarships for girl students
+
+  utter_committee:
+  - text: |
+      College Committees:
+      - Cultural Committee
+      - Technical Committee
+      - Sports Committee
+      - Anti-Ragging Committee
+      - Women's Cell
+      - Grievance Redressal Cell
+
+  utter_hod:
+  - text: "The HOD of {department} is Dr. [Name]. You can contact them at [Email] during college hours."
+
+  utter_principal:
+  - text: "Our principal is Dr. [Principal Name]. You can contact them at principal@college.edu or visit during office hours."
+
+  utter_floor:
+  - text: |
+      College Building Structure:
+      - Ground Floor: Administration, Principal's Office, Main Hall
+      - First Floor: Computer Science Department
+      - Second Floor: IT Department
+      - Third Floor: ECE Department
+      - Fourth Floor: Mechanical Department
+      - Fifth Floor: Civil Department
+
+  utter_event:
+  - text: |
+      Upcoming College Events:
+      - Technical Fest: [Date]
+      - Cultural Fest: [Date]
+      - Sports Meet: [Date]
+      - Annual Day: [Date]
+
+  utter_sports:
+  - text: |
+      Sports Facilities:
+      - Cricket ground
+      - Football ground
+      - Basketball court
+      - Volleyball court
+      - Badminton court
+      - Table tennis
+      - Indoor games
+
+  utter_library:
+  - text: |
+      Library Timings:
+      - Monday to Friday: 9:00 AM to 8:00 PM
+      - Saturday: 9:00 AM to 5:00 PM
+      - Sunday: 10:00 AM to 4:00 PM
+      
+      Facilities:
+      - 50,000+ books
+      - Digital library
+      - E-journals
+      - Reading rooms
+
+  utter_canteen:
+  - text: |
+      Canteen Information:
+      - Timings: 8:00 AM to 6:00 PM
+      - Serves breakfast, lunch, and snacks
+      - Hygienic food
+      - Seating capacity: 150 students
+
+  utter_menu:
+  - text: |
+      Today's Canteen Menu:
+      - Breakfast: Idli, Dosa, Poha, Tea/Coffee
+      - Lunch: Thali (Roti, Rice, Dal, 2 Sabzi, Salad, Curd)
+      - Snacks: Samosa, Sandwich, Pakora, Cold Drinks
+
+  utter_hostel:
+  - text: |
+      Hostel Information:
+      - Separate hostels for boys and girls
+      - Rooms: Single, Double, Triple occupancy
+      - Facilities: 24/7 Wi-Fi, Common room, Reading room, Gym
+      - Fees: ₹50,000 - ₹75,000 per semester
+      - Location: Inside campus, 5-minute walk from academic blocks
+
+  utter_mess_timetable:
+  - text: |
+      Mess Timings:
+      - Breakfast: 7:30 AM - 9:30 AM
+      - Lunch: 12:30 PM - 2:30 PM
+      - Snacks: 4:30 PM - 6:00 PM
+      - Dinner: 8:00 PM - 10:00 PM
+
+  utter_vacation:
+  - text: |
+      Upcoming Holidays/Vacations:
+      - Mid-term break: [Date] to [Date]
+      - Summer vacation: [Date] to [Date]
+      - Winter vacation: [Date] to [Date]
+      - Public holidays as per government calendar
+
+  utter_syllabus:
+  - text: "You can find the detailed syllabus and timetable on the college website: [College Website URL]/syllabus"
+
+  utter_ragging:
+  - text: |
+      Anti-Ragging Policy:
+      - Ragging is strictly prohibited
+      - 24/7 anti-ragging helpline: 1800-XXX-XXXX
+      - Immediate disciplinary action will be taken against offenders
+      - Anonymous complaints can be made at antiragging@college.edu
+
+  utter_default:
+  - text: "I'm sorry, I can only answer questions related to college information."
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true

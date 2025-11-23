@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Chat UI Mockup — Student AI Bot</title>
+    <style>
+      body { background: #0b1220; font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; color:#eef2ff; display:flex; align-items:center; justify-content:center; height:100vh; margin:0; }
+      .device {
+        width: 380px; height: 780px; border-radius: 28px; background: linear-gradient(180deg,#0f172a,#071024); box-shadow: 0 20px 60px rgba(2,6,23,0.7), inset 0 1px 0 rgba(255,255,255,0.02); position:relative; overflow:hidden;
+        border: 1px solid rgba(255,255,255,0.04);
+      }
+      .header { height:72px; display:flex; align-items:center; padding:14px 18px; gap:12px; border-bottom:1px solid rgba(255,255,255,0.03); }
+      .avatar { width:44px; height:44px; border-radius:10px; background:linear-gradient(135deg,#60a5fa,#a78bfa); display:flex; align-items:center; justify-content:center; font-weight:700; color:#fff; }
+      .title { font-size:16px; font-weight:600; }
+      .subtitle { font-size:12px; color:rgba(255,255,255,0.6); }
+      .messages { padding:18px; height: calc(100% - 72px - 92px); overflow:auto; display:flex; flex-direction:column; gap:12px; }
+      .msg { max-width:78%; padding:12px 14px; border-radius:14px; line-height:1.25; box-shadow: 0 2px 6px rgba(2,6,23,0.4); }
+      .msg.you { margin-left:auto; background: linear-gradient(180deg,#0ea5a9,#06b6d4); color:#022; border-bottom-right-radius:4px; }
+      .msg.bot { margin-right:auto; background: rgba(255,255,255,0.06); color:#eef2ff; border-bottom-left-radius:4px; }
+      .timestamp { display:block; font-size:11px; color:rgba(255,255,255,0.45); margin-top:6px; }
+      .input-bar { position:absolute; left:18px; right:18px; bottom:18px; display:flex; gap:8px; }
+      .input { flex:1; background: rgba(255,255,255,0.04); border-radius:12px; padding:12px 14px; color:#fff; border:none; outline:none; }
+      .send { background:linear-gradient(180deg,#7c3aed,#4f46e5); color:#fff; border:none; padding:10px 14px; border-radius:12px; font-weight:600; }
+      .chip { display:inline-block; padding:6px 10px; background: rgba(255,255,255,0.03); border-radius:999px; font-size:12px; color:rgba(255,255,255,0.85); }
+      /* sample highlight */
+      .badge { display:inline-block; padding:4px 8px; background:rgba(163,230,53,0.12); color:#a3e635; border-radius:8px; font-size:11px; }
+    </style>
+  </head>
+  <body>
+    <div class="device" role="region" aria-label="Chat UI mockup">
+      <div class="header">
+        <div class="avatar">AI</div>
+        <div>
+          <div class="title">Student AI Chatbot</div>
+          <div class="subtitle">Answers for academics & admin • Online</div>
+        </div>
+      </div>
+
+      <div class="messages" id="messages">
+        <div class="msg bot">
+          <div><strong>Bot:</strong> Hello! I'm the Student AI Bot. How can I help you today?</div>
+          <span class="timestamp">12:34 PM</span>
+        </div>
+
+        <div class="msg you">
+          <div><strong>You:</strong> Hi</div>
+          <span class="timestamp">12:34 PM</span>
+        </div>
+
+        <div class="msg bot">
+          <div><strong>Bot:</strong> Semester exams start on <span class="badge">15th November</span>. Would you like the syllabus or exam schedule?</div>
+          <span class="timestamp">12:35 PM</span>
+        </div>
+
+        <div class="msg you">
+          <div><strong>You:</strong> Show my latest grades</div>
+          <span class="timestamp">12:36 PM</span>
+        </div>
+
+        <div class="msg bot">
+          <div><strong>Bot:</strong> Your latest grades: Math — A, CS — B+, Physics — A-. Would you like a detailed breakdown?</div>
+          <span class="timestamp">12:36 PM</span>
+        </div>
+      </div>
+
+      <div class="input-bar">
+        <input class="input" placeholder="Type a message..." value="When are semester exams?" aria-label="Message input" />
+        <button class="send">Send</button>
+      </div>
+    </div>
+
+  </body>
+</html>

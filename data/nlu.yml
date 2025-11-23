@@ -1,0 +1,1048 @@
+version: "3.1"
+
+nlu:
+# ========== Basic Intents ==========
+- intent: greet
+  examples: |
+    - hi
+    - hello
+    - hey
+    - good morning
+    - good afternoon
+    - good evening
+    - hi there
+    - hello there
+    - greetings
+    - namaste
+    - hi bot
+    - hey there
+    - howdy
+    - hiya
+    - hello!
+    - hi!
+    - hey!
+    - good day
+    - morning!
+    - afternoon!
+    - evening!
+    - hello, how are you?
+    - hi, good to see you
+    - hello, nice to meet you
+    - greetings friend
+    - hi, how's it going?
+    - hey, what's up?
+    - hi there, how are you today?
+    - hello, nice to see you
+
+- intent: goodbye
+  examples: |
+    - bye
+    - goodbye
+    - see you
+    - see ya
+    - take care
+    - catch you later
+    - bye bye
+    - good night
+    - see you later
+    - have a good one
+    - talk to you later
+    - signing off
+    - until next time
+    - bye for now
+    - see you tomorrow
+    - take it easy
+    - until we meet again
+    - farewell
+    - good night and sweet dreams
+    - see you soon
+    - catch you on the flip side
+    - bye, have a great day
+    - goodbye for now
+    - I'm off
+    - talk to you soon
+    - see you around
+    - bye, take care
+    - good night, sleep well
+
+- intent: creator
+  examples: |
+    - who created you
+    - who made you
+    - who developed you
+    - who is your creator
+    - who is your developer
+    - who built you
+    - who programmed you
+    - who designed you
+    - who is behind you
+    - who is responsible for you
+    - who made this bot
+    - who's your creator
+    - who's your developer
+    - who made this chatbot
+    - who is your maker
+    - who coded you
+    - who's the brain behind you
+    - who's your programmer
+    - who's your designer
+    - who's responsible for creating you
+    - who's your parent
+    - who's your boss
+    - who do you work for
+    - who owns you
+    - who's in charge of you
+
+- intent: name
+  examples: |
+    - what is your name
+    - who are you
+    - what should I call you
+    - do you have a name
+    - tell me your name
+    - what's your name
+    - what are you called
+    - may I know your name
+    - what do I call you
+    - identify yourself
+    - your name please
+    - can you tell me your name
+    - who might you be
+    - what name do you go by
+    - what's your full name
+    - do you have a nickname
+    - what do people call you
+    - what's your given name
+    - what's your full name
+    - what do I address you as
+    - what name should I use for you
+    - how should I refer to you
+    - what's your official name
+    - what are you named
+
+# ========== College Information Intents ==========
+- intent: hours
+  examples: |
+    - what are the college timings
+    - when is the college open
+    - college working hours
+    - what time does college start
+    - what time does college end
+    - college opening hours
+    - college timings
+    - working days of college
+    - is college open on weekends
+    - college schedule
+    - college hours
+    - when is the college closed
+    - what are college hours
+    - what are the timings of the college
+    - tell me the college timings
+    - college timings please
+    - timing of college
+    - what time does the college open?
+    - what time does the college close?
+    - opening time of college
+    - closing time of college
+    - college office hours
+    - campus hours
+    - college working timings
+    - what are the college timings?
+    - "What are the college timings?"
+    - college timings?
+    - when does the college open?
+    - what time does the college open and close
+    - what are the working hours of the college
+    - when does the college day start and end
+    - what are the college office timings
+    - when is the college administrative office open
+    - what are the college timings on weekdays
+    - does the college have different timings on weekends
+    - when do classes start in the morning
+    - when do classes end in the evening
+    - what are the college timings for students
+    - what are the college timings for staff
+    - is the college open today
+    - what time does the college open tomorrow
+    - when does the college close on fridays
+    - are there any late opening days
+    - what are the college hours on saturdays
+    - when does the college open on sundays
+    - what are the college timings during exams
+    - are there any changes in college timings this week
+
+- intent: number
+  examples: |
+    - what is the college contact number
+    - how can I contact the college
+    - college phone number
+    - college contact info
+    - college helpline number
+    - office contact details
+    - admission office number
+    - principal office contact
+    - emergency contact number
+    - college email address
+    - how to reach college office
+    - what's the college's phone number
+    - can I have the college's contact information
+    - where can I find the college's phone number
+    - what's the main contact number for the college
+    - how do I call the college
+    - what's the college's landline number
+    - is there a helpline number for the college
+    - what's the admission office's contact number
+    - how can I reach the principal's office
+    - what's the college's official email
+    - where can I find the college's contact details
+    - how do I get in touch with the college
+    - what's the best number to call the college
+    - does the college have a customer service number
+    - how can I contact the administration
+    - what's the college's main telephone number
+    - is there a directory of college contacts
+    - how do I reach the front desk
+    - what's the college's general inquiry number
+
+- intent: location
+  examples: |
+    - where is the college located
+    - college address
+    - how to reach the college
+    - college map location
+    - directions to college
+    - college campus location
+    - where is the campus
+    - college full address with pincode
+    - how far is the college from [location]
+    - nearest landmark to college
+    - what's the exact location of the college
+    - can you give me directions to the college
+    - where exactly is the college situated
+    - what's the complete address of the college
+    - how do I get to the college from [location]
+    - is there a map showing the college location
+    - what's the nearest bus stop to the college
+    - which area is the college in
+    - what's the nearest railway station to the college
+    - is there parking available at the college
+    - what are the GPS coordinates of the college
+    - how long does it take to reach the college from [location]
+    - which is the best route to the college
+    - is the college located in the city center
+    - what's the landmark near the college
+    - is the college campus spread across multiple locations
+    - how to reach the college by public transport
+    - is there a metro station near the college
+    - what's the pin code of the college
+    - can I get an auto to the college from here
+
+- intent: course
+  examples: |
+    - what courses do you offer
+    - list of programs available
+    - which branches are there
+    - undergraduate courses
+    - postgraduate courses
+    - diploma courses
+    - engineering branches
+    - management courses
+    - computer science course details
+    - eligibility for [course]
+    - duration of [course]
+    - what academic programs are available
+    - can you list all the courses offered
+    - what degrees does the college offer
+    - what are the different streams available
+    - which engineering specializations do you have
+    - do you offer any short-term courses
+    - what are the certification courses available
+    - is there a PhD program
+    - what are the professional courses offered
+    - can you tell me about the MBA program
+    - what's the duration of the B.Tech course
+    - what are the eligibility criteria for [course]
+    - do you have any distance learning programs
+    - what are the specializations in computer science
+    - is there an integrated program
+    - what are the different departments in the college
+    - do you offer any part-time courses
+    - what's the fee structure for [course]
+    - are there any new courses introduced recently
+    - what's the admission process for [course]
+
+- intent: fees
+  examples: |
+    - what is the fee structure
+    - how much is the tuition fee
+    - hostel fees
+    - mess charges
+    - semester fees
+    - annual fees
+    - fee payment options
+    - scholarship options
+    - fee concession
+    - installment payment
+    - late fee charges
+    - refund policy
+    - what's the total cost of the course
+    - how much does [course] cost per year
+    - are there any additional fees
+    - what's the admission fee
+    - is there a registration fee
+    - what's the examination fee
+    - are there any hidden charges
+    - what's the fee for international students
+    - is the hostel fee included in the tuition
+    - what's the fee for the first semester
+    - are there any payment plans available
+    - can I pay the fees in installments
+    - what's the late fee amount
+    - is there a scholarship program
+    - how can I apply for fee concession
+    - what documents are needed for fee payment
+    - is there a fee refund if I cancel admission
+    - what's the fee structure for [specific course]
+    - are there any discounts for early payment
+
+- intent: admission
+  examples: |
+    - admission process
+    - how to get admission
+    - admission requirements
+    - eligibility criteria
+    - entrance exam details
+    - admission form
+    - last date for admission
+    - admission helpline
+    - counseling process
+    - admission schedule
+    - direct admission
+    - management quota
+    - how do I apply for admission
+    - what's the admission procedure
+    - what are the documents required for admission
+    - when does the admission process start
+    - is there an entrance test for admission
+    - what's the minimum percentage required
+    - how can I check my admission status
+    - what's the admission fee
+    - is there any age limit for admission
+    - what's the admission schedule for this year
+    - how to get admission under management quota
+    - what's the selection criteria
+    - is there any reservation policy
+    - how to apply for lateral entry
+    - what's the admission process for international students
+    - are there any entrance exam coaching classes
+    - what's the cut-off for [course] admission
+    - how to download the admission form
+    - is there any entrance exam waiver
+
+- intent: document
+  examples: |
+    - documents required for admission
+    - what certificates to bring
+    - photo id proof
+    - transfer certificate
+    - migration certificate
+    - caste certificate
+    - income certificate
+    - medical certificate
+    - passport size photos
+    - document verification
+    - notarized documents
+    - what documents do I need for admission
+    - list of required documents for [course]
+    - how many passport photos are needed
+    - is aadhar card mandatory
+    - do I need to submit original certificates
+    - what's the format for the medical certificate
+    - is domicile certificate required
+    - do I need to get my documents attested
+    - what's the size of photographs required
+    - is character certificate necessary
+    - do I need to submit mark sheets of all years
+    - is there any affidavit required
+    - what documents are needed for scholarship application
+    - do I need to submit a gap certificate
+    - is migration certificate mandatory for all students
+    - what's the process for document verification
+    - do I need to submit any additional documents for reservation category
+    - is there any document submission deadline
+    - what if I'm missing a document
+
+- intent: uniform
+  examples: |
+    - college dress code
+    - uniform guidelines
+    - what to wear to college
+    - formal dress code
+    - casual day
+    - college t-shirt
+    - lab coat requirement
+    - sports uniform
+    - cultural dress code
+    - winter uniform
+    - shoes specification
+    - what's the dress code for college
+    - is uniform compulsory
+    - what should I wear on the first day
+    - are jeans allowed in college
+    - is there a specific color code
+    - what kind of shoes are permitted
+    - is there a different dress code for lab
+    - what's the winter dress code
+    - can I wear shorts to college
+    - are t-shirts allowed
+    - what's the dress code for presentations
+    - is there a formal dress day
+    - what should I wear for practical sessions
+    - are sandals allowed in college
+    - is there a specific dress code for cultural events
+    - what's the dress code for girls
+    - what's the dress code for boys
+    - are there any restrictions on hairstyles
+    - what's not allowed in the dress code
+
+- intent: college_intake
+  examples: |
+    - how many seats per branch
+    - student intake capacity
+    - how many students per class
+    - branch-wise intake
+    - total students in college
+    - class strength
+    - number of students in [branch]
+    - seat matrix
+    - sanctioned strength
+    - student capacity
+    - what's the total intake of the college
+    - how many students are admitted each year
+    - what's the student-teacher ratio
+    - how many seats are there in computer science
+    - is there any increase in intake this year
+    - what's the total number of students in the college
+    - how many students are there in each batch
+    - what's the sanctioned strength for [course]
+    - is there any reservation in the intake
+    - how many seats are available for general category
+    - what's the branch-wise distribution of seats
+    - is there any management quota seats
+    - how many students are there in the entire college
+    - what's the maximum capacity of the college
+    - are there any additional seats for NRI students
+    - what's the current enrollment in [department]
+    - how many students graduate each year
+
+- intent: facilities
+  examples: |
+    - what facilities are available
+    - college amenities
+    - lab facilities
+    - sports facilities
+    - medical facilities
+    - transportation facility
+    - wifi availability
+    - computer labs
+    - seminar halls
+    - auditorium capacity
+    - parking facility
+    - what facilities does the college provide
+    - tell me about the campus facilities
+    - does the college have a gym
+    - is there a library in the college
+    - what sports facilities are available
+    - are there any medical facilities on campus
+    - does the college provide transportation
+    - is wi-fi available throughout the campus
+    - what are the computer lab timings
+    - does the college have a canteen
+    - is there a book bank facility
+    - what are the hostel facilities like
+    - does the college have a playground
+    - are there any research facilities
+    - what kind of labs does the college have
+    - is there a placement cell
+    - does the college have a seminar hall
+    - what's the capacity of the auditorium
+    - are there any recreational facilities
+
+- intent: infrastructure
+  examples: |
+    - college building details
+    - campus infrastructure
+    - college area
+    - number of buildings
+    - classrooms
+    - library facilities
+    - hostel buildings
+    - sports complex
+    - canteen facilities
+    - medical room
+    - what's the campus size
+    - tell me about the college infrastructure
+    - how many buildings are there in the campus
+    - what's the total area of the college
+    - are the classrooms air-conditioned
+    - does the college have smart classrooms
+    - what are the library timings
+    - is there a separate building for each department
+    - what sports facilities are available on campus
+    - is there an auditorium in the college
+    - what's the seating capacity of the seminar hall
+    - are there any research centers in the college
+    - does the college have a computer center
+    - what's the capacity of the hostel
+    - are there any medical facilities on campus
+    - is there a gymnasium in the college
+    - what are the canteen facilities like
+    - does the college have a playground
+    - are there any conference rooms
+    - what's the condition of the college buildings
+
+- intent: dress_code
+  examples: |
+    - what is the dress code
+    - dress code for college
+    - what should I wear to college
+    - is there a uniform
+    - what's the dress policy
+    - are jeans allowed
+    - can I wear t-shirts
+    - dress rules
+    - clothing guidelines
+    - what's the dress standard
+    - formal dress requirements
+    - dress code policy
+    - what to wear to college
+    - college uniform rules
+    - is formal dress compulsory
+    - dress code for students
+    - what's not allowed to wear
+    - dress code for boys
+    - dress code for girls
+    - footwear policy
+    - are shorts allowed
+    - dress code for practicals
+    - dress code for lab
+    - dress code for workshops
+    - dress code for special days
+    - what's the dress code?
+    - What is the dress code?
+    - What’s the dress code?
+    - "What's the dress code?"
+    - dress code?
+
+- intent: placement
+  examples: |
+    - placement statistics
+    - highest package
+    - average package
+    - top recruiters
+    - placement cell
+    - internship opportunities
+    - placement training
+    - placement process
+    - placement eligibility
+    - company visits
+    - placement records
+    - what's the placement scenario
+    - which companies visit the campus
+    - what was the highest package offered last year
+    - what's the average salary package
+    - does the college provide 100% placement
+    - what's the placement percentage
+    - are there any international placements
+    - what's the placement process
+    - is there any placement training provided
+    - what's the eligibility criteria for placements
+    - which are the top recruiting companies
+    - how many students got placed last year
+    - what's the minimum package offered
+    - are there any pre-placement offers
+    - what kind of roles are offered to students
+    - is there any placement assistance for higher studies
+    - what's the placement scenario for [specific branch]
+    - are there any internship opportunities
+    - how does the college prepare students for placements
+
+- intent: scholarship
+  examples: |
+    - available scholarships
+    - how to apply for scholarship
+    - merit scholarship
+    - government scholarship
+    - fee waiver
+    - scholarship eligibility
+    - scholarship application
+    - last date for scholarship
+    - scholarship amount
+    - documents for scholarship
+    - what scholarships are available for students
+    - am I eligible for any scholarship
+    - how to apply for a merit scholarship
+    - what's the last date to apply for scholarships
+    - what documents are needed for scholarship application
+    - is there any scholarship for economically weaker sections
+    - what's the scholarship amount
+    - are there any sports scholarships
+    - is there any scholarship for girls
+    - what's the minimum percentage required for scholarship
+    - how often are scholarships awarded
+    - is there any scholarship for SC/ST students
+    - what's the process to renew a scholarship
+    - are there any research scholarships
+    - is there any scholarship for differently-abled students
+    - what's the income limit for scholarship eligibility
+    - how will I receive the scholarship amount
+    - is there any scholarship for minority students
+    - what's the selection process for scholarships
+
+- intent: committee
+  examples: |
+    - list of college committees
+    - cultural committee
+    - technical committee
+    - sports committee
+    - anti-ragging committee
+    - women's cell
+    - grievance cell
+    - placement cell
+    - nss unit
+    - ncc unit
+    - eco club
+    - what committees are active in the college
+    - how to join a committee
+    - what does the cultural committee do
+    - who is the head of the technical committee
+    - when do the committees meet
+    - is there a student council
+    - what's the role of the anti-ragging committee
+    - how to file a complaint with the grievance cell
+    - what events does the cultural committee organize
+    - is there a magazine committee
+    - what's the purpose of the eco club
+    - how are committee members selected
+    - what's the role of the placement cell
+    - is there an alumni committee
+    - what activities does the NSS unit conduct
+    - is NCC compulsory in the college
+    - what's the role of the sports committee
+    - how to contact the women's cell
+    - are there any academic committees
+
+- intent: hod
+  examples: |
+    - who is the HOD of [department]
+    - computer science HOD
+    - mechanical HOD contact
+    - electronics HOD name
+    - civil department head
+    - IT HOD email
+    - department head details
+    - HOD office timing
+    - how to meet HOD
+    - HOD cabin location
+    - who is the head of the [department] department
+    - can I have the contact number of [department] HOD
+    - what are the office hours of the HOD
+    - how to schedule a meeting with the HOD
+    - who is the current HOD of computer science
+    - what's the email id of the mechanical HOD
+    - where is the HOD's office located
+    - who is in charge of the [department]
+    - how to contact the department head
+    - who is the head of department for [subject]
+    - what's the name of the electronics HOD
+    - is the HOD available today
+    - how to write an email to the HOD
+    - who is the acting HOD of [department]
+    - what's the extension number of the HOD
+    - can I meet the HOD without appointment
+    - who is the senior most professor in [department]
+    - how to address the HOD in an email
+
+- intent: principal
+  examples: |
+    - who is the principal
+    - principal name
+    - principal contact
+    - principal office timing
+    - how to meet principal
+    - principal email
+    - principal message
+    - principal cabin location
+    - principal office number
+    - principal's vision
+    - who is the current principal of the college
+    - what's the principal's contact information
+    - how can I schedule a meeting with the principal
+    - what are the principal's office hours
+    - where is the principal's office located
+    - what's the email address of the principal
+    - who is the acting principal
+    - how to write a letter to the principal
+    - what's the principal's vision for the college
+    - can I meet the principal without an appointment
+    - what's the principal's educational background
+    - how long has the current principal been in office
+    - what's the principal's leadership style
+    - is the principal available for student meetings
+    - how to contact the principal in an emergency
+    - what initiatives has the principal introduced
+    - can students directly approach the principal
+    - what's the principal's policy on student issues
+    - how often does the principal address the students
+
+- intent: event
+  examples: |
+    - upcoming college events
+    - technical fest details
+    - cultural fest date
+    - sports meet
+    - annual day function
+    - workshop schedule
+    - seminar details
+    - guest lectures
+    - college celebrations
+    - event registration
+    - what events are happening this month
+    - when is the next college fest
+    - how to participate in [event name]
+    - is there any workshop scheduled
+    - what's the theme of this year's cultural fest
+    - are there any guest lectures planned
+    - how to register for [event name]
+    - what's the schedule for sports day
+    - is there any inter-college competition
+    - what are the upcoming technical events
+    - are there any cultural programs this week
+    - how to volunteer for college events
+    - what's the date of the annual function
+    - are there any coding competitions
+    - what time does the seminar start
+    - is there an entry fee for the event
+    - who are the chief guests for the function
+    - what are the rules for participation
+    - where will the event take place
+
+- intent: sports
+  examples: |
+    - sports facilities
+    - sports teams
+    - sports competitions
+    - sports equipment
+    - indoor games
+    - outdoor games
+    - sports achievements
+    - sports quota admission
+    - sports scholarship
+    - gymnasium
+    - what sports facilities are available
+    - does the college have a basketball court
+    - are there any sports teams in the college
+    - what are the timings for the gym
+    - is there a swimming pool in the college
+    - what sports competitions are held annually
+    - how to join the cricket team
+    - are there any sports scholarships available
+    - what's the process for sports quota admission
+    - does the college have a sports coach
+    - what are the achievements of the sports department
+    - are there any inter-college tournaments
+    - what indoor games can students play
+    - is there a sports complex in the college
+    - what's the dress code for sports activities
+    - are there any yoga classes conducted
+    - how to get access to sports equipment
+    - is there any fee for using the sports facilities
+    - what are the rules for using the gym
+    - are there any sports events for faculty
+
+- intent: library
+  examples: |
+    - library timing
+    - library membership
+    - number of books
+    - digital library
+    - book issue policy
+    - library rules
+    - reference section
+    - journal access
+    - study rooms
+    - library staff
+    - what are the library working hours
+    - how many books can I issue at a time
+    - is the library open on weekends
+    - what's the late fee for returning books
+    - how to access the digital library
+    - what's the process for library membership
+    - are there any study rooms available
+    - how to search for a book in the library
+    - what's the total collection of the library
+    - are there any e-journals available
+    - can I borrow reference books
+    - what's the procedure for book renewal
+    - is there a book return box
+    - how to suggest a book for purchase
+    - what are the rules for using the reading room
+    - is photocopying facility available in the library
+    - how to access online databases
+    - what's the timing for the reference section
+    - are there any special collections in the library
+
+- intent: canteen
+  examples: |
+    - canteen menu
+    - canteen timing
+    - food quality
+    - canteen rates
+    - seating capacity
+    - hygienic food
+    - canteen staff
+    - breakfast menu
+    - lunch menu
+    - snacks menu
+    - what's on the canteen menu today
+    - what are the canteen working hours
+    - how's the food quality in the canteen
+    - are the canteen prices reasonable
+    - is the canteen open on weekends
+    - what time does the canteen open in the morning
+    - is there a separate vegetarian section
+    - what's the most popular dish in the canteen
+    - are there any healthy food options available
+    - does the canteen serve breakfast
+    - what's the price of a full meal
+    - is outside food allowed in the canteen
+    - are there any combo meals available
+    - what's the seating capacity of the canteen
+    - is the canteen air-conditioned
+    - how's the hygiene maintained in the canteen
+    - are there any special dishes on weekends
+    - what payment methods are accepted in the canteen
+    - is there a water dispenser in the canteen
+
+- intent: menu
+  examples: |
+    - today's menu
+    - food items available
+    - veg options
+    - non-veg options
+    - special meals
+    - juice counter
+    - snacks available
+    - healthy food
+    - combo meals
+    - food prices
+    - what's for lunch today
+    - do you have any vegan options
+    - what's the special dish of the day
+    - are there any diet food options
+    - what kind of sandwiches do you have
+    - is there a separate breakfast menu
+    - what's included in the combo meal
+    - do you serve fresh juices
+    - what's the price of a regular thali
+    - are there any Chinese food options
+    - what's the most ordered item
+    - do you have any sugar-free desserts
+    - what's the price of a cup of coffee
+    - are there any seasonal specials
+    - do you have any combo offers
+    - what's the price range of the items
+    - are there any student discounts available
+    - what's the portion size like
+    - do you have any gluten-free options
+
+- intent: hostel
+  examples: |
+    - hostel facilities
+    - hostel fees
+    - hostel rules
+    - hostel rooms
+    - hostel warden
+    - hostel timing
+    - hostel food
+    - hostel admission
+    - hostel security
+    - hostel rooms
+    - what are the hostel timings
+    - how to apply for hostel admission
+    - what's the fee structure for the hostel
+    - what facilities are available in the hostel
+    - is the hostel within the campus
+    - what's the room sharing arrangement
+    - are there any laundry facilities in the hostel
+    - what's the food quality like in the hostel
+    - are there any visitor timings for the hostel
+    - what's the procedure for hostel leave
+    - is there 24/7 security in the hostel
+    - what items are provided in the hostel room
+    - are there any restrictions on using electrical appliances
+    - how to contact the hostel warden
+    - what's the hostel curfew time
+    - are there any medical facilities in the hostel
+    - what's the policy on guests in the hostel
+    - is there a gym in the hostel
+    - how's the internet connectivity in the hostel
+
+- intent: mess_timetable
+  examples: |
+    - mess timing
+    - breakfast time
+    - lunch time
+    - dinner time
+    - sunday special
+    - mess menu
+    - mess charges
+    - mess committee
+    - mess rules
+    - food quality
+    - what's the mess menu for this week
+    - what time is breakfast served
+    - are there any special meals on weekends
+    - what's the monthly mess fee
+    - how's the food quality in the mess
+    - what are the mess timings on holidays
+    - is the mess compulsory for hostel students
+    - how to give feedback about the mess food
+    - what's the procedure for availing mess facility
+    - are there any options for people with dietary restrictions
+    - what's the menu for today's dinner
+    - is there any system for guest meals
+    - what's the policy on missing a meal
+    - how often is the menu changed
+    - are there any special arrangements during exams
+    - what's the procedure for discontinuing mess facility
+    - is there any rebate for not using the mess
+    - what's the composition of the mess committee
+    - how to apply for mess rebate
+
+- intent: vacation
+  examples: |
+    - college holidays
+    - vacation dates
+    - semester break
+    - summer vacation
+    - winter vacation
+    - public holidays
+    - college reopening date
+    - holiday list
+    - mid-term break
+    - exam holidays
+    - when does the summer vacation start
+    - what's the date for diwali break
+    - is the college closed on [date]
+    - when is the next long weekend
+    - what's the schedule for semester break
+    - are there any holidays this month
+    - when do the winter vacations begin
+    - is the college open on [festival] holiday
+    - what's the last working day before christmas
+    - when do the summer vacations end
+    - is there a holiday for [local festival]
+    - what's the schedule for puja holidays
+    - are there any special holidays declared
+    - when is the next extended weekend
+    - what's the college's policy on bridge holidays
+    - are there any working saturdays
+    - when will the holiday list be published
+    - is the college closed on election day
+    - what's the schedule for mid-semester break
+
+- intent: syllabus
+  examples: |
+    - course syllabus
+    - semester wise subjects
+    - exam pattern
+    - credit system
+    - subject codes
+    - reference books
+    - study material
+    - practical syllabus
+    - project guidelines
+    - evaluation pattern
+    - where can I find the detailed syllabus
+    - what subjects are there in the third semester
+    - what's the exam pattern for [subject]
+    - how many credits is [subject] worth
+    - what's the syllabus for the upcoming exams
+    - are there any changes in the syllabus this year
+    - what reference books are recommended for [subject]
+    - is the syllabus available online
+    - what topics are covered in [subject]
+    - what's the weightage of practicals in the final marks
+    - are there any elective subjects in the curriculum
+    - what's the duration of each semester
+    - is there any change in the syllabus for next academic year
+    - what's the evaluation criteria for [subject]
+    - are there any additional reference materials provided
+    - what's the syllabus for the entrance exam
+    - how often is the syllabus updated
+    - what's the distribution of marks for internal assessment
+
+- intent: ragging
+  examples: |
+    - anti-ragging policy
+    - ragging helpline
+    - ragging complaints
+    - anti-ragging committee
+    - what is ragging
+    - punishment for ragging
+    - anti-ragging affidavit
+    - ragging is banned
+    - ragging free campus
+    - report ragging
+    - how to report a ragging incident
+    - what's the college's stance on ragging
+    - is there an anti-ragging squad
+    - what are the consequences of ragging
+    - how to file a complaint against ragging
+    - is ragging common in this college
+    - what measures are taken to prevent ragging
+    - is there a helpline number for ragging complaints
+    - what support is available for ragging victims
+    - are there any awareness programs about ragging
+    - what's the legal action against ragging
+    - how to identify ragging
+    - what's the role of the anti-ragging committee
+    - are there any counseling services for ragging victims
+    - what's the procedure for handling ragging complaints
+    - is there any online portal to report ragging
+    - what's the punishment for ragging as per UGC guidelines
+    - how does the college ensure a ragging-free environment
+
+- intent: bot_challenge
+  examples: |
+    - are you a bot
+    - are you human
+    - am I talking to a bot
+    - who am I talking to
+    - is this a chatbot
+    - are you a robot
+    - are you real
+    - are you AI
+    - are you a computer program
+    - how do you work
+    - am I talking to a bot?
+    - am I talking to a human?
+    - are you a real person
+    - is this a real conversation
+    - are you automated
+    - who created you
+    - what are you
+    - are you a virtual assistant
+    - are you a machine
+    - do you have feelings
+    - can you think for yourself
+    - are you alive
+    - are you sentient
+    - are you conscious
+    - are you self-aware
+    - do you have a body
+    - are you just a program
+    - can you pass the Turing test
+    - are you an AI language model
+    - are you an artificial intelligence
